@@ -1,0 +1,30 @@
+# Personal AI Employee - Python Dependencies
+# Bronze Tier Requirements
+
+# Core dependencies (Bronze tier - minimal)
+# No external dependencies required for base watchers!
+# The filesystem_watcher.py uses only Python standard library
+
+# Optional: For advanced watchers (Silver/Gold tier)
+
+# Gmail Watcher (requires Google API setup)
+# google-auth==2.25.0
+# google-auth-oauthlib==1.1.0
+# google-auth-httplib2==0.1.1
+# google-api-python-client==2.109.0
+
+# WhatsApp Watcher (requires Playwright)
+# playwright==1.40.0
+
+# File System Watcher with watchdog (optional, for event-based watching)
+# watchdog==3.0.0
+
+# MCP Client (for calling MCP servers)
+# httpx>=0.25.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Development
+pytest>=7.4.0
+pytest-cov>=4.1.0

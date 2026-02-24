@@ -1,0 +1,2 @@
+This is a test file to verify Bronze Tier functionality.
+Created for hackathon verification.
